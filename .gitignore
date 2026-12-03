@@ -1,0 +1,15 @@
+﻿bin/
+obj/
+publish/
+.vs/
+*.user
+*.suo
+config.json
+**/config.json
+cards_cache.json
+**/cards_cache.json
+kwork_feed.json
+**/kwork_feed.json
+*.bak
+*.bak2
+rjohn_code.txt

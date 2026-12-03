@@ -1,0 +1,4 @@
+﻿{
+  "NexusApiKey": "YOUR_NEXUS_MODS_API_KEY_HERE",
+  "GitHubToken": "YOUR_GITHUB_PERSONAL_ACCESS_TOKEN_HERE"
+}
