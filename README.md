@@ -28,7 +28,7 @@
 ## Быстрый старт
 1. Склонируйте репозиторий:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/rj270387-maker/RJohnModStats.git
    ```
 2. Переименуйте `config.example.json` в `config.json` в директории запуска и укажите свои токены (`NexusApiKey`, `GitHubToken`).
 3. Соберите и запустите проект:
